@@ -1,0 +1,20 @@
+{
+  "name": "folder-info",
+  "version": "1.0.0",
+  "description": "This is project regarding getting folder info.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "folder-info"
+  ],
+  "author": "Prajwal Kulkarni",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
